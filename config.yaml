@@ -19,6 +19,9 @@ course:
     - RNCP41879BC01  ## AMOA : Étude des besoins métier et études fonctionnelles
     - RNCP41879BC04  ## AMOA : Travail en contexte Agile (récits utilisateur, priorisation)
   timing: 1 ## durée en jours : le cours n'en fixe pas, mais le vérificateur exige un nombre positif
+  location: "mixte" ## facultatif : "présentiel", "distanciel" ou "mixte" (défaut : "mixte")
+  supervision: "formateur" ## facultatif : "formateur" (avec formateur ou formatrice), "autonomie",
+                           ## ou "autoformation" (auto-formation connexe à un cours) ; défaut : "formateur"
 
 credits:
   authors: ## signataires du cours, dans l'ordre où ils doivent apparaître
